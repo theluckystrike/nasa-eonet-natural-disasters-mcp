@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theluckystrike/nasa-eonet-natural-disasters-mcp",
   "title": "NASA EONET Natural Disasters MCP",
-  "description": "Live NASA EONET v3 natural disaster tracking for wildfires, storms, volcanoes, and regional hazard alerts.",
+  "description": "Live NASA EONET v3 natural disaster tracking for wildfires, storms, volcanoes, and hazards.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/theluckystrike/nasa-eonet-natural-disasters-mcp",
