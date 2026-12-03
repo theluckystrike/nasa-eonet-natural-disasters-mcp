@@ -1,0 +1,55 @@
+{
+  "name": "nasa-eonet-natural-disasters-mcp",
+  "version": "1.0.0",
+  "description": "Live NASA EONET v3 API for active natural disasters, wildfire and severe storm tracking, event categories, and geographic bounding-box hazard alerts over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/nasa-eonet-natural-disasters-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/nasa-eonet-natural-disasters-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/nasa-eonet-natural-disasters-mcp/",
+  "bin": {
+    "nasa-eonet-natural-disasters-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "nasa",
+    "eonet",
+    "natural-disasters",
+    "wildfires",
+    "storms",
+    "volcanoes",
+    "hazards",
+    "cloudflare-workers"
+  ]
+}
